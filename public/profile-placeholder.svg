@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 보여주기용 더미 프로필 사진. 진짜 사진으로 바꿀 때는 src/data/profile.ts의 image 경로를 고치세요. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)"/>
+  <circle cx="100" cy="80" r="36" fill="#ffffff" fill-opacity="0.9"/>
+  <path d="M30 200c0-42 31-70 70-70s70 28 70 70z" fill="#ffffff" fill-opacity="0.9"/>
+</svg>
