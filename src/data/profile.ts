@@ -2,6 +2,8 @@ export type LinkItem = {
   id: string;
   title: string;
   url: string;
+  /** 제목 앞에 붙는 이모지 (선택) */
+  emoji?: string;
 };
 
 export type Profile = {
@@ -19,8 +21,8 @@ export const profile: Profile = {
   // 화면에는 112px로 보이므로 고해상도 화면용으로 2배(224px) PNG를 받습니다.
   image: "https://placehold.co/224x224/orange/white/png",
   links: [
-    { id: "github", title: "GitHub", url: "https://github.com/" },
-    { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com/" },
-    { id: "blog", title: "Blog", url: "https://example.com/" },
+    { id: "github", title: "깃허브", url: "https://github.com/maychung365", emoji: "🐱" },
+    { id: "blog", title: "블로그", url: "https://blog.naver.com/maychung", emoji: "😀" },
+    { id: "email", title: "이메일", url: "mailto:maychung@naver.com", emoji: "☘️" },
   ],
 };

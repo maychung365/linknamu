@@ -10,7 +10,7 @@ export default function LinkList({ links }: Props) {
     <ul className="flex w-full flex-col gap-4">
       {links.map((link) => (
         <li key={link.id}>
-          <LinkCard id={link.id} title={link.title} url={link.url} />
+          <LinkCard id={link.id} title={link.title} url={link.url} emoji={link.emoji} />
         </li>
       ))}
     </ul>
