@@ -16,7 +16,7 @@ export type Profile = {
 
 // TODO: 아래는 보여주기용 더미 값입니다. 진짜 이름·소개·사진·링크로 바꿔 주세요.
 export const profile: Profile = {
-  name: "정만영",
+  name: "웹가든",
   bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요",
   image: "/profile.jpg",
   links: [
