@@ -33,7 +33,7 @@ export default function ThemeToggle() {
       onClick={toggle}
       aria-label={label}
       title={label}
-      className="fixed right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-700 shadow-sm transition hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-200"
+      className="fixed right-5 top-5 z-10 flex h-11 w-11 items-center justify-center rounded-full border border-white/70 bg-white/45 text-stone-600 shadow-[0_6px_18px_-10px_rgba(160,90,40,0.35)] backdrop-blur-xl transition duration-300 hover:bg-white/65 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-300 dark:border-white/10 dark:bg-white/[0.06] dark:text-stone-300 dark:hover:bg-white/[0.1]"
     >
       {/* 테마를 읽기 전에는 아이콘을 숨겨 잘못된 아이콘이 깜빡이지 않게 합니다. */}
       <span className={theme === null ? "invisible" : ""}>

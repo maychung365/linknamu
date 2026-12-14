@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import ThemeToggle from "@/components/ThemeToggle";
 import { themeInitScript } from "@/data/theme";
+// 한글 웹폰트 Pretendard: 화면에 쓰인 글자 범위의 파일만 내려받는 분할 버전입니다.
+import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -20,7 +22,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
-      <body className="bg-neutral-100 antialiased transition-colors dark:bg-neutral-900">
+      <body className="min-h-screen font-sans text-stone-800 antialiased dark:text-stone-100">
+        {/* 유리 질감의 카드 뒤로 은은하게 비치는 장식용 빛 번짐 */}
+        <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+          <div className="absolute -left-24 -top-24 h-80 w-80 rounded-full bg-orange-200/50 blur-3xl dark:bg-orange-500/10" />
+          <div className="absolute -bottom-32 -right-20 h-96 w-96 rounded-full bg-rose-200/40 blur-3xl dark:bg-rose-500/10" />
+        </div>
         <ThemeToggle />
         {children}
       </body>

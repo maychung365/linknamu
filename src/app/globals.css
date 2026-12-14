@@ -1,3 +1,14 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  body {
+    /* 크림색 → 연한 살구색의 따뜻한 그라데이션. 스크롤해도 배경이 고정되어 보이게 합니다. */
+    background: linear-gradient(170deg, #fffaf3 0%, #fdf1e5 45%, #fadcc6 100%) fixed;
+  }
+
+  .dark body {
+    background: linear-gradient(170deg, #1d1916 0%, #241c17 50%, #2e211a 100%) fixed;
+  }
+}
